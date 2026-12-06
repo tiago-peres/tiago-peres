@@ -37,4 +37,4 @@ All of it is on [tiagoperes.com/blog](https://tiagoperes.com/blog/).
 
 ### Elsewhere
 
-[Website](https://tiagoperes.com) | [Work](https://tiagoperes.com/work/) | [LinkedIn](https://www.linkedin.com/in/tiago-peres/) | [Stack Overflow](https://stackoverflow.com/users/5675325/tiago-peres) | [Fiverr](https://www.fiverr.com/brotherperes) | [Contra](https://contra.com/tiago_peres_givkfsfx)
+[Website](https://tiagoperes.com) | [Work](https://tiagoperes.com/work/) | [LinkedIn](https://www.linkedin.com/in/tiago-peres/) | [Stack Overflow](https://stackoverflow.com/users/5675325/tiago-peres) | [Fiverr](https://www.fiverr.com/brotherperes) | [Upwork](https://www.upwork.com/freelancers/~01c04880098a8bedf6) | [Clutch](https://clutch.co/profile/tiago-martins-peres-unipessoal-lda) | [Contra](https://contra.com/tiago_peres_givkfsfx)
