@@ -2,27 +2,28 @@
 
 ### Hi, I'm Tiago Peres
 
-I'm Tiago Martins Peres, an AI engineer and full-stack developer in Peniche, Portugal. I help teams and founders take RAG, agents and LLM features from prototype to production, with the evals, monitoring and handover that production needs. I've been building software for more than ten years, for companies like Nestlé, PwC and EDP and for small teams starting from a blank page, and I work remotely with clients anywhere in the world.
+I build fixed-price AI for companies: assistants that answer from your own documents, AI inside the product you already run, and automation for the work your team repeats. You work directly with the engineer who builds it, and the scope and the price are agreed in writing before any work starts.
 
-Have an AI idea you want to get right? Tell me about it on **[tiagoperes.com](https://tiagoperes.com)**.
+I'm an AI engineer and full-stack developer in Peniche, Portugal, with more than ten years of shipping software. I lead development on PwC's AI-enabled internal audit platform, and built on a Nestlé platform where scientists now produce state-of-the-art reports in minutes instead of months. I work remotely with clients anywhere in the world.
 
-### What I work on
+### Three services, every price published
 
-- [AI applications, integrations and chatbots](https://tiagoperes.com/services/ai-applications/): RAG systems, assistants over your own content and LLM features inside the product you already run
-- [Practical AI for your business](https://tiagoperes.com/services/practical-ai/): finding where AI pays in your operation and automating the workflows that cost you most
-- [Build your MVP in 4 to 8 weeks](https://tiagoperes.com/services/mvp/): fixed scope, fixed price and a working demo every week
-- [Digital transformation without the hype](https://tiagoperes.com/services/digital-transformation/): starting at the bottleneck, not the tool
+- [AI applications, integrations and chatbots](https://tiagoperes.com/services/ai-applications/): RAG assistants over your own content, with citations and an eval set, or an LLM feature wired into your system. €4,000 to €21,000 and up.
+- [Build your MVP in 4 to 8 weeks](https://tiagoperes.com/services/mvp/): a first version real users can sign up to and use, with a working demo every week. €14,000 to €28,000 and up, with a scope and prototype first from €2,000.
+- [AI and automation for your operations](https://tiagoperes.com/services/practical-ai/): start at the bottleneck, automate the workflows that cost you most, and measure whether they moved. €2,000 to €21,000 and up.
+
+Not sure which one fits? The [written scoping](https://tiagoperes.com/scoping/) settles it for €400: what to build first, what to leave out, the risks and a fixed price, back within three working days. Or try the free [estimator](https://tiagoperes.com/estimate/).
 
 ### Latest writing
 
-I write about building with AI and what it changes for the people doing the work, in six languages, each piece read aloud by [a clone of my voice](https://tiagoperes.com/blog/cloning-my-voice-to-read-this-blog/).
+I write about building with AI and what it costs, in six languages, most pieces read aloud by [a clone of my voice](https://tiagoperes.com/blog/cloning-my-voice-to-read-this-blog/).
 
 <!-- LATEST-WRITING:START -->
-- [Jev Answers in Probabilities. The Question Is Still Yours.](https://tiagoperes.com/blog/jev-answers-in-probabilities/) (22 Sep 2026)
-- [Where Will the Next Seniors Come From?](https://tiagoperes.com/blog/where-will-the-next-seniors-come-from/) (15 Aug 2026)
-- [The Sorrow at the Good](https://tiagoperes.com/blog/the-sorrow-at-the-good/) (15 Aug 2026)
-- [Scratch, Veto, Go: Two Evenings That Almost Didn't Happen](https://tiagoperes.com/blog/scratch-veto-go/) (14 Aug 2026)
-- [Who Pays When the AI Is Wrong? I Read Ten Vendors' Terms to Find Out](https://tiagoperes.com/blog/who-pays-when-the-ai-is-wrong/) (13 Aug 2026)
+- [What an AI Assistant Over Your Documents Costs, Line by Line](https://tiagoperes.com/blog/what-an-ai-document-assistant-costs/) (5 Dec 2026)
+- [Your AI Assistant Can Now Brief Me Directly](https://tiagoperes.com/blog/your-ai-assistant-can-brief-me/) (4 Dec 2026)
+- [Two Numbers Would Settle It. Nobody Posted Them.](https://tiagoperes.com/blog/two-numbers-would-settle-it/) (3 Dec 2026)
+- [Finding Bugs Got Cheap. Fixing Them Did Not.](https://tiagoperes.com/blog/finding-bugs-got-cheap/) (2 Dec 2026)
+- [When the AI Has to Film Its Own Review](https://tiagoperes.com/blog/review-it-on-camera/) (12 Oct 2026)
 <!-- LATEST-WRITING:END -->
 
 All of it is on [tiagoperes.com/blog](https://tiagoperes.com/blog/).
@@ -36,4 +37,4 @@ All of it is on [tiagoperes.com/blog](https://tiagoperes.com/blog/).
 
 ### Elsewhere
 
-[Website](https://tiagoperes.com) | [LinkedIn](https://www.linkedin.com/in/tiago-peres/) | [Stack Overflow](https://stackoverflow.com/users/5675325/tiago-peres) | [Fiverr](https://www.fiverr.com/brotherperes)
+[Website](https://tiagoperes.com) | [Work](https://tiagoperes.com/work/) | [LinkedIn](https://www.linkedin.com/in/tiago-peres/) | [Stack Overflow](https://stackoverflow.com/users/5675325/tiago-peres) | [Fiverr](https://www.fiverr.com/brotherperes) | [Contra](https://contra.com/tiago_peres_givkfsfx)
